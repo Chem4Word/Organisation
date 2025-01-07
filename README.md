@@ -8,3 +8,7 @@ The Chemistry AddIn for Microsoft Word (Chem4Word) project is run by :-
 |<a href="https://github.com/MikeWilliams-UK"><img src="https://avatars2.githubusercontent.com/u/13162784?v=4&s=80" alt="@MikeWilliams-UK"></a>|[Mike Williams](https://github.com/MikeWilliams-UK "@MikeWilliams-UK")|Lead Developer|
 |<a href="https://github.com/Wydna"><img src="https://avatars2.githubusercontent.com/u/3438413?v=4&s=80" alt="@Wydna" width=80 height=80></a>|[Andy Wright](https://github.com/Wydna "@Wydna")|Developer|
 |<a href="https://github.com/jat45"><img src="https://avatars1.githubusercontent.com/u/3379329?v=4&s=80" alt="@jat45"></a>|[Joe Townsend](https://github.com/jat45 "@jat45")|Developer|
+
+If you like our work, please consider donating at <a href="https://www.buymeacoffee.com/chem4word">Buy Me A Coffee</a>
+
+<a href="https://www.buymeacoffee.com/chem4word"><img src="https://github.com/Chem4Word/.github/blob/main/profile/Buy%20Me%20A%20Coffee.png" width=200 height=200 alt="Buy us a coffee" title="Buy us a coffee"></a>
