@@ -18,3 +18,5 @@ Previous Maintainers
 |Avatar|Name|Role|
 | --- | --- | --- |
 |<a href="https://github.com/jat45"><img src="https://avatars1.githubusercontent.com/u/3379329?v=4" alt="@jat45" width=96></a>|[Joe Townsend](https://github.com/jat45 "@jat45")|Developer|
+|<a href="https://github.com/gergelyoroszi"><img src="https://avatars.githubusercontent.com/u/5927438?v=4" alt="@gergelyoroszi" width=96></a>|[Gergely Oroszi](https://github.com/gergelyoroszi "@gergelyoroszi")|Developer|
+
